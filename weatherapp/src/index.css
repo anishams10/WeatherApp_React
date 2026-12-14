@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --text: #C9D8F2;
+  --text-h: #FFFFFF;
+  --bg: #142D52;
+  --border: rgba(255, 255, 255, 0.18);
+  --accent: #7465FF;
+
+  --shadow:
+    0 8px 32px rgba(0, 0, 0, 0.15);
+
+  --sans: 'Inter', sans-serif;
+  --heading: 'Plus Jakarta Sans', sans-serif;
+
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
